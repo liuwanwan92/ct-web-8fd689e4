@@ -1,0 +1,22 @@
+{
+  "server": "https://localhost:9200",
+  "theme": "https://localhost:9200/themes/owncloud/theme.json",
+  "openIdConnect": {
+    "metadata_url": "https://localhost:9200/.well-known/openid-configuration",
+    "authority": "https://localhost:9200",
+    "client_id": "web",
+    "response_type": "code"
+  },
+  "apps": [
+    "files",
+    "text-editor",
+    "preview",
+    "pdf-viewer",
+    "search",
+    "admin-settings",
+    "external",
+    "ocm",
+    "app-store",
+    "password-protected-folders"
+  ]
+}

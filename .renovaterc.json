@@ -1,0 +1,14 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["github>owncloud-ops/renovate-presets:docker"],
+  "prConcurrentLimit": 15,
+  "ignoreDeps": ["@adobe/leonardo-contrast-colors"],
+  "postUpdateOptions": ["pnpmDedupe"],
+  "rangeStrategy": "bump",
+  "packageRules": [
+    {
+      "matchPackageNames": ["vue", "@vue/shared", "@vue/compiler-dom", "@vue/compiler-sfc"],
+      "groupName": "vue monorepo"
+    }
+  ]
+}
